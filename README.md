@@ -50,6 +50,9 @@ lib/
 - The project is intentionally demo-oriented and uses local assets and mock content.
 - If you want, the next step could be to connect it to real content, add state management, or extend the sharing flow.
 
-## Notes
-- The project is intentionally demo-oriented and uses local assets and mock content.
-- If you want, the next step could be to connect it to real content, add state management, or extend the sharing flow.
+
+## Demo
+
+https://github.com/user-attachments/assets/1376d5b5-fcfa-4f53-b418-35344f2a4ef2
+
+
