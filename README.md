@@ -52,8 +52,7 @@ lib/
 
 
 ## Demo
-
-https://github.com/user-attachments/assets/e539212d-718e-4dee-86fd-770df31c2b7a
+![Brandie Smart Posts Demo](https://github.com/user-attachments/assets/e539212d-718e-4dee-86fd-770df31c2b7a)
 
 
 
